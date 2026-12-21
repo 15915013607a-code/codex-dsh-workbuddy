@@ -1,0 +1,15 @@
+{
+  "name": "codex-dsh-workbuddy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "中文本地多 AI 协作台，支持任务复核、进度记录与按需派单",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node console.cjs",
+    "test": "node --test --test-reporter=spec \"*.test.cjs\"",
+    "demo": "node verify-pwm.cjs",
+    "doctor": "node doctor.cjs"
+  }
+}

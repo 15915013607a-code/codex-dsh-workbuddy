@@ -1,0 +1,18 @@
+# Local state and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+*.tmp
+*.jsonl
+*.zip
+/.active.json
+/.wake-*
+/receipt-*.json
+/WorkBuddy收件箱/
+/协作记录/
+node_modules/
+.DS_Store
+Thumbs.db
